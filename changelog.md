@@ -1,2 +1,13 @@
 # 1.0.0
-- Edit this file to change your mod's changelog.
+- Added Gameplay Keybinds:
+    - P1 Jump
+    - P2 Jump
+    - Checkpoint Add
+    - Remove Checkpoint
+
+- Added Native Startpos Switcher.
+    - Next Startpos
+    - Previous Startpos.
+
+
+

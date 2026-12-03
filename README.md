@@ -1,23 +1,23 @@
 # Keybinds Manager
-This is where she makes a mod.
+Since the recent Geode updates, many iOS and Android players were not longer able to use external keyboards or Sayo devices to play Geometry Dash.
 
-<img src="logo.png" width="150" alt="the mod's logo" />
+**Keybinds Manager** allows iOS and Android players to customize gameplay Keybinds.
 
-*Update logo.png to change your mod's icon (please)*
+It is an independent alternative to the popular mod: Custom Keybinds, developed by the Geode Team, since it hasn't been updated. *sad*
 
-## Getting started
-We recommend heading over to [the getting started section on our docs](https://docs.geode-sdk.org/getting-started/) for useful info on what to do next.
+# Usage
+This mod replicates almost the core functionality of Custom Keybinds. 
 
-## Build instructions
-For more info, see [our docs](https://docs.geode-sdk.org/getting-started/create-mod#build)
-```sh
-# Assuming you have the Geode CLI set up already
-geode build
-```
+To configure your Keybinds, open the Keybinds Manager page in Geode's installed mods menu and select the settings icon in the bottom-left corner. From there, you can customize the available keybinds.
 
-# Resources
-* [Geode SDK Documentation](https://docs.geode-sdk.org/)
-* [Geode SDK Source Code](https://github.com/geode-sdk/geode/)
-* [Geode CLI](https://github.com/geode-sdk/cli)
-* [Bindings](https://github.com/geode-sdk/bindings/)
-* [Dev Tools](https://github.com/geode-sdk/DevTools)
+
+# Why needed?
+On the recent updates, RobTop added vanilla keybinds to the game, but left aside a big part of the community who played with keyboards and sayo devices on their phones or tablets.
+
+So if you're a PC player, this mod is completely useless.
+
+# Dependencies Warning
+
+Mods that depend on the original Custom Keybinds mod are not automatically compatible with Keybinds Manager.
+
+This is an independent implementation developed from scratch, not a replacement that preserves the original mod's API. Compatibility with other mods must be implemented separately.

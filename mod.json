@@ -14,6 +14,7 @@
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
+	"source":"https://github.com/mM4aGD/KeybindsManager",
 	"settings": {
 		"gameplay-title": {
 			"type": "title",
@@ -55,5 +56,7 @@
 			"default": [],
 			"category": "gameplay"
 		}
+		
 	}
+	
 }
