@@ -53,5 +53,19 @@ class keyBinPopup : public geode::Popup {
     }
 };
 
+class keyBinPopHan : public CCNode {
+public:
+    void onClick(CCObject* sender) {
+        keyBinPopup::create()->show();
+    }
+};
 
+auto settingsButton = popup->getChildByID("settings-button");
+
+if (settingsButton) {
+    auto handler = keyBinPopHan::create();
+    handler->autorelease();
+
+    settingsButton->setTarget(handler, menu_selector(keyBinPopHan::onClick));
+}
 
