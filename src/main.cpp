@@ -3,19 +3,6 @@ using namespace geode::prelude;
 #include <Geode/modify/MenuLayer.hpp>
 #include <Geode/ui/GeodeUI.hpp>
 
-$on_mod(Loaded) {
-    geode::ModPopupUIEvent().listen(
-        [](FLAlertLayer* popup, std::string_view modID, std::optional<geode::Mod*> mod) {
-
-            if (modID != "conia.keybinds-manager") {
-                return ListenerResult::Propagate;
-            }
-
-            return ListenerResult::Propagate;
-        }
-    );
-}
-
 //ui
 
 class keyBinPopup : public geode::Popup {
@@ -55,17 +42,35 @@ class keyBinPopup : public geode::Popup {
 
 class keyBinPopHan : public CCNode {
 public:
+    static keyBinPopHan* create() {
+        auto ret = new keyBinPopHan();
+        ret->autorelease();
+        return ret;
+    }
+
     void onClick(CCObject* sender) {
         keyBinPopup::create()->show();
     }
 };
 
-auto settingsButton = popup->getChildByID("settings-button");
+$on_mod(Loaded) {
+    geode::ModPopupUIEvent().listen(
+        [](FLAlertLayer* popup, std::string_view modID, std::optional<geode::Mod*> mod) {
 
-if (settingsButton) {
-    auto handler = keyBinPopHan::create();
-    handler->autorelease();
+            if (modID != "conia.keybinds-manager") {
+                return ListenerResult::Propagate;
+            }
 
-    settingsButton->setTarget(handler, menu_selector(keyBinPopHan::onClick));
+            auto settingsButton = popup->getChildByID("settings-button");
+
+            if (settingsButton) {
+                auto handler = keyBinPopHan::create();
+                popup->addChild(handler);
+
+                settingsButton->setTarget(handler, menu_selector(keyBinPopHan::onClick));
+            }
+
+            return ListenerResult::Propagate;
+        }
+    );
 }
-
