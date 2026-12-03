@@ -67,10 +67,13 @@ $on_mod(Loaded) {
                 auto handler = keyBinPopHan::create();
                 popup->addChild(handler);
 
-                settingsButton->setTarget(handler, menu_selector(keyBinPopHan::onClick));
+                static_cast<CCMenuItem*>(settingsButton)->setTarget(
+                    handler,
+                    menu_selector(keyBinPopHan::onClick)
+                );
             }
 
             return ListenerResult::Propagate;
         }
-    );
+    ).leak();
 }
