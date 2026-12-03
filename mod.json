@@ -6,11 +6,11 @@
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "coniac.keybinds-manager",
+	"id": "mm4a.keybinds-manager",
 	"name": "Keybinds Manager",
 	"version": "v1.0.0",
 	"developer": "mM4a",
-	"description": "Customizable gameplay keybinds for Geometry Dash.",
+	"description": "Allows users to customize keybinds for Geometry Dash as an alternative to Custom Keybinds.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
@@ -22,42 +22,36 @@
 		"p1-jump": {
 			"type": "keybind",
 			"name": "P1 Jump",
-			"description": "Keybinds for Player 1 jump.",
 			"default": ["Space", "W"],
 			"category": "gameplay"
 		},
 		"p2-jump": {
 			"type": "keybind",
 			"name": "P2 Jump",
-			"description": "Keybinds for Player 2 jump.",
 			"default": ["Up"],
 			"category": "gameplay"
 		},
 		"checkpoint-add": {
 			"type": "keybind",
 			"name": "Add Checkpoint",
-			"description": "Add a practice checkpoint.",
 			"default": ["Z"],
 			"category": "gameplay"
 		},
 		"checkpoint-remove": {
 			"type": "keybind",
 			"name": "Remove Checkpoint",
-			"description": "Remove a practice checkpoint.",
 			"default": ["X"],
 			"category": "gameplay"
 		},
 		"next-startpos": {
 			"type": "keybind",
 			"name": "Next StartPos",
-			"description": "Select the next StartPos.",
 			"default": [],
 			"category": "gameplay"
 		},
 		"previous-startpos": {
 			"type": "keybind",
 			"name": "Previous StartPos",
-			"description": "Select the previous StartPos.",
 			"default": [],
 			"category": "gameplay"
 		}
