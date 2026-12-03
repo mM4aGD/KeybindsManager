@@ -10,8 +10,56 @@
 	"name": "Keybinds Manager",
 	"version": "v1.0.0",
 	"developer": "mM4a",
-	"description": "",
+	"description": "Customizable gameplay keybinds for Geometry Dash.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
+	},
+	"settings": {
+		"gameplay-title": {
+			"type": "title",
+			"name": "Gameplay"
+		},
+		"p1-jump": {
+			"type": "keybind",
+			"name": "P1 Jump",
+			"description": "Keybinds for Player 1 jump.",
+			"default": ["Space", "W"],
+			"category": "gameplay"
+		},
+		"p2-jump": {
+			"type": "keybind",
+			"name": "P2 Jump",
+			"description": "Keybinds for Player 2 jump.",
+			"default": ["Up"],
+			"category": "gameplay"
+		},
+		"checkpoint-add": {
+			"type": "keybind",
+			"name": "Add Checkpoint",
+			"description": "Add a practice checkpoint.",
+			"default": ["Z"],
+			"category": "gameplay"
+		},
+		"checkpoint-remove": {
+			"type": "keybind",
+			"name": "Remove Checkpoint",
+			"description": "Remove a practice checkpoint.",
+			"default": ["X"],
+			"category": "gameplay"
+		},
+		"next-startpos": {
+			"type": "keybind",
+			"name": "Next StartPos",
+			"description": "Select the next StartPos.",
+			"default": [],
+			"category": "gameplay"
+		},
+		"previous-startpos": {
+			"type": "keybind",
+			"name": "Previous StartPos",
+			"description": "Select the previous StartPos.",
+			"default": [],
+			"category": "gameplay"
+		}
 	}
 }
