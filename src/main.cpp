@@ -67,7 +67,9 @@ $on_mod(Loaded) {
                 auto handler = keyBinPopHan::create();
                 popup->addChild(handler);
 
-                static_cast<CCMenuItem*>(settingsButton)->setTarget(
+                auto settingsMenuItem = static_cast<CCMenuItem*>(settingsButton);
+                settingsMenuItem->setEnabled(true);
+                settingsMenuItem->setTarget(
                     handler,
                     menu_selector(keyBinPopHan::onClick)
                 );
