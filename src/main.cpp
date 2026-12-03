@@ -1,3 +1,57 @@
 #include <Geode/Geode.hpp>
 using namespace geode::prelude;
 #include <Geode/modify/MenuLayer.hpp>
+#include <Geode/ui/GeodeUI.hpp>
+
+$on_mod(Loaded) {
+    geode::ModPopupUIEvent().listen(
+        [](FLAlertLayer* popup, std::string_view modID, std::optional<geode::Mod*> mod) {
+
+            if (modID != "conia.keybinds-manager") {
+                return ListenerResult::Propagate;
+            }
+
+            return ListenerResult::Propagate;
+        }
+    );
+}
+
+//ui
+
+class keyBinPopup : public geode::Popup {
+    private:
+    bool init() {
+        if (!Popup::init(380.f, 240.f))
+            return false;
+
+        auto winSize = m_mainLayer->getContentSize();
+
+        auto keyBinBG = CCLayerColor::create(
+            {40, 40, 66, 255},
+            winSize.width,
+            winSize.height
+        );
+
+        keyBinBG->setPosition({0.f, 0.f});
+
+        m_mainLayer->addChild(keyBinBG);
+
+        return true;
+    }
+
+    public:
+    static keyBinPopup* create() {
+        auto ret = new keyBinPopup();
+
+        if (ret->init()) {
+            ret->autorelease();
+            return ret;
+        }
+
+        delete ret;
+        return nullptr;
+    }
+};
+
+
+
