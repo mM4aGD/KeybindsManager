@@ -6,11 +6,11 @@
 		"android": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "mm4a.keybinds-manager",
-	"name": "Keybinds Manager",
+	"id": "mm4a.mobile-keybindssupport",
+	"name": "Mobile Keyboard Support",
 	"version": "v1.0.0",
 	"developer": "mM4a",
-	"description": "Allows users to customize keybinds for Geometry Dash as an alternative to Custom Keybinds.",
+	"description": "Allows Tablet/Phone users to use Keyboards / Sayo devices while playing.",
 	"dependencies": {
 		"geode.node-ids": ">=v1.23.3"
 	},
